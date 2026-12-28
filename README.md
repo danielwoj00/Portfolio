@@ -1,9 +1,5 @@
 # Daniel Wojciechowski – QA & Test Automation Specialist
 
-[![Portfolio QA CI](https://github.com/danielwoj00/Portfolio/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/danielwoj00/Portfolio/actions/workflows/ci.yml?query=branch%3Amain)
-
-[Live test report](https://danielwoj00.github.io/Portfolio/reports/playwright-main/)
-
 **Software Tester | Test Automation Engineer | Quality Assurance Specialist**
 
 > Passionate about ensuring software quality through comprehensive testing, test automation, and AI-assisted quality assurance. With 5+ years of commercial experience, I specialize in building robust automation frameworks, designing effective test strategies, and collaborating with cross-functional teams.
