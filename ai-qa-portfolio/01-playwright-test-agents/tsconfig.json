@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "commonjs",
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "types": ["node"]
+  },
+  "include": [
+    "pages/**/*.ts",
+    "fixtures/**/*.ts",
+    "tests/**/*.ts",
+    "defect-demo/**/*.ts",
+    "playwright.config.ts",
+    "playwright.defects.config.ts",
+    "playwright.showcase.config.ts",
+    "playwright.agent.config.ts",
+    "seed.spec.ts"
+  ]
+}

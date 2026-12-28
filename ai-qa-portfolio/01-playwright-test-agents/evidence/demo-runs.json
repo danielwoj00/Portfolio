@@ -1,0 +1,239 @@
+{
+  "description": "Selected fields from two Playwright JSON reports; local paths and binary attachments omitted.",
+  "runs": [
+    {
+      "startTime": "2026-12-28T13:04:38.251Z",
+      "durationMs": 16845.036,
+      "cases": [
+        {
+          "title": "Expand Testing identifies two broken images",
+          "expectedStatus": "passed",
+          "outcome": "expected",
+          "attemptStatuses": [
+            "passed"
+          ],
+          "observations": {
+            "Image observations": [
+              {
+                "alt": "Image 1",
+                "path": "/asdf.jpg",
+                "width": 0
+              },
+              {
+                "alt": "Image 2",
+                "path": "/hjkl.jpg",
+                "width": 0
+              },
+              {
+                "alt": "Image 3",
+                "path": "/img/avatar-blank.jpg",
+                "width": 160
+              }
+            ]
+          }
+        },
+        {
+          "title": "Expand Testing reports the documented JavaScript error",
+          "expectedStatus": "passed",
+          "outcome": "expected",
+          "attemptStatuses": [
+            "passed"
+          ],
+          "observations": {
+            "Observed page error": "Cannot read properties of undefined (reading 'xyz')"
+          }
+        },
+        {
+          "title": "Sauce Demo problem account shows different catalog images",
+          "expectedStatus": "passed",
+          "outcome": "expected",
+          "attemptStatuses": [
+            "passed"
+          ],
+          "observations": {
+            "Catalog image comparison": {
+              "standard": [
+                {
+                  "name": "Sauce Labs Backpack",
+                  "image": "/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg"
+                },
+                {
+                  "name": "Sauce Labs Bike Light",
+                  "image": "/assets/bike-light-1200x1500-DxcZRFOA.jpg"
+                },
+                {
+                  "name": "Sauce Labs Bolt T-Shirt",
+                  "image": "/assets/bolt-shirt-1200x1500-mR0ldpVS.jpg"
+                },
+                {
+                  "name": "Sauce Labs Fleece Jacket",
+                  "image": "/assets/sauce-pullover-1200x1500-BfbI-PSd.jpg"
+                },
+                {
+                  "name": "Sauce Labs Onesie",
+                  "image": "/assets/red-onesie-1200x1500-BrSuq0ic.jpg"
+                },
+                {
+                  "name": "Test.allTheThings() T-Shirt (Red)",
+                  "image": "/assets/red-tatt-1200x1500-E-qp6aYf.jpg"
+                }
+              ],
+              "problem": [
+                {
+                  "name": "Sauce Labs Backpack",
+                  "image": "/assets/sl-404-Cq1a9k9X.jpg"
+                },
+                {
+                  "name": "Sauce Labs Bike Light",
+                  "image": "/assets/sl-404-Cq1a9k9X.jpg"
+                },
+                {
+                  "name": "Sauce Labs Bolt T-Shirt",
+                  "image": "/assets/sl-404-Cq1a9k9X.jpg"
+                },
+                {
+                  "name": "Sauce Labs Fleece Jacket",
+                  "image": "/assets/sl-404-Cq1a9k9X.jpg"
+                },
+                {
+                  "name": "Sauce Labs Onesie",
+                  "image": "/assets/sl-404-Cq1a9k9X.jpg"
+                },
+                {
+                  "name": "Test.allTheThings() T-Shirt (Red)",
+                  "image": "/assets/sl-404-Cq1a9k9X.jpg"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "title": "The Internet exposes the known JavaScript error @regression @known-defect",
+          "expectedStatus": "passed",
+          "outcome": "expected",
+          "attemptStatuses": [
+            "passed"
+          ],
+          "observations": {}
+        }
+      ]
+    },
+    {
+      "startTime": "2026-12-28T13:04:57.603Z",
+      "durationMs": 16238.463,
+      "cases": [
+        {
+          "title": "Expand Testing identifies two broken images",
+          "expectedStatus": "passed",
+          "outcome": "expected",
+          "attemptStatuses": [
+            "passed"
+          ],
+          "observations": {
+            "Image observations": [
+              {
+                "alt": "Image 1",
+                "path": "/asdf.jpg",
+                "width": 0
+              },
+              {
+                "alt": "Image 2",
+                "path": "/hjkl.jpg",
+                "width": 0
+              },
+              {
+                "alt": "Image 3",
+                "path": "/img/avatar-blank.jpg",
+                "width": 160
+              }
+            ]
+          }
+        },
+        {
+          "title": "Expand Testing reports the documented JavaScript error",
+          "expectedStatus": "passed",
+          "outcome": "expected",
+          "attemptStatuses": [
+            "passed"
+          ],
+          "observations": {
+            "Observed page error": "Cannot read properties of undefined (reading 'xyz')"
+          }
+        },
+        {
+          "title": "Sauce Demo problem account shows different catalog images",
+          "expectedStatus": "passed",
+          "outcome": "expected",
+          "attemptStatuses": [
+            "passed"
+          ],
+          "observations": {
+            "Catalog image comparison": {
+              "standard": [
+                {
+                  "name": "Sauce Labs Backpack",
+                  "image": "/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg"
+                },
+                {
+                  "name": "Sauce Labs Bike Light",
+                  "image": "/assets/bike-light-1200x1500-DxcZRFOA.jpg"
+                },
+                {
+                  "name": "Sauce Labs Bolt T-Shirt",
+                  "image": "/assets/bolt-shirt-1200x1500-mR0ldpVS.jpg"
+                },
+                {
+                  "name": "Sauce Labs Fleece Jacket",
+                  "image": "/assets/sauce-pullover-1200x1500-BfbI-PSd.jpg"
+                },
+                {
+                  "name": "Sauce Labs Onesie",
+                  "image": "/assets/red-onesie-1200x1500-BrSuq0ic.jpg"
+                },
+                {
+                  "name": "Test.allTheThings() T-Shirt (Red)",
+                  "image": "/assets/red-tatt-1200x1500-E-qp6aYf.jpg"
+                }
+              ],
+              "problem": [
+                {
+                  "name": "Sauce Labs Backpack",
+                  "image": "/assets/sl-404-Cq1a9k9X.jpg"
+                },
+                {
+                  "name": "Sauce Labs Bike Light",
+                  "image": "/assets/sl-404-Cq1a9k9X.jpg"
+                },
+                {
+                  "name": "Sauce Labs Bolt T-Shirt",
+                  "image": "/assets/sl-404-Cq1a9k9X.jpg"
+                },
+                {
+                  "name": "Sauce Labs Fleece Jacket",
+                  "image": "/assets/sl-404-Cq1a9k9X.jpg"
+                },
+                {
+                  "name": "Sauce Labs Onesie",
+                  "image": "/assets/sl-404-Cq1a9k9X.jpg"
+                },
+                {
+                  "name": "Test.allTheThings() T-Shirt (Red)",
+                  "image": "/assets/sl-404-Cq1a9k9X.jpg"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "title": "The Internet exposes the known JavaScript error @regression @known-defect",
+          "expectedStatus": "passed",
+          "outcome": "expected",
+          "attemptStatuses": [
+            "passed"
+          ],
+          "observations": {}
+        }
+      ]
+    }
+  ]
+}

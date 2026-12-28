@@ -1,0 +1,65 @@
+name: Portfolio QA CI
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: ai-qa-portfolio/01-playwright-test-agents/package-lock.json
+      - run: npm ci
+        working-directory: ai-qa-portfolio/01-playwright-test-agents
+      - run: npx playwright install chromium
+        working-directory: ai-qa-portfolio/01-playwright-test-agents
+      - run: npm run lint
+        working-directory: ai-qa-portfolio/01-playwright-test-agents
+      - run: npx tsc --noEmit
+        working-directory: ai-qa-portfolio/01-playwright-test-agents
+      - name: Run main Playwright suite
+        id: main_tests
+        continue-on-error: true
+        run: npm test
+        working-directory: ai-qa-portfolio/01-playwright-test-agents
+      - name: Build portfolio site
+        id: site
+        if: ${{ !cancelled() }}
+        shell: pwsh
+        run: ./build-site.ps1
+        working-directory: ai-qa-portfolio
+      - name: Configure Pages
+        id: configure_pages
+        if: ${{ !cancelled() && steps.site.outcome == 'success' && steps.main_tests.outcome != '' && steps.main_tests.outcome != 'skipped' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request' }}
+        uses: actions/configure-pages@v5
+      - name: Upload Pages artifact
+        id: upload_pages
+        if: ${{ !cancelled() && steps.configure_pages.outcome == 'success' }}
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ai-qa-portfolio/site
+      - name: Deploy to GitHub Pages
+        if: ${{ !cancelled() && steps.upload_pages.outcome == 'success' }}
+        uses: actions/deploy-pages@v4
+      - name: Upload main Playwright report
+        uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: playwright-main-report
+          path: ai-qa-portfolio/01-playwright-test-agents/playwright-report/
+          if-no-files-found: warn
+      - name: Fail job when the suite fails
+        if: ${{ !cancelled() && steps.main_tests.outcome == 'failure' }}
+        shell: pwsh
+        run: exit 1

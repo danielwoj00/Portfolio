@@ -1,0 +1,317 @@
+{
+  "description": "Selected fields from the Playwright JSON reporter; local paths and attachments omitted.",
+  "stats": {
+    "startTime": "2026-12-28T13:05:16.528Z",
+    "duration": 71974.368,
+    "expected": 36,
+    "skipped": 2,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "cases": [
+    {
+      "title": "lists products and validates the response shape",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "returns a product by id",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "negative: unknown product is not successful",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "pagination page 2 is non-negative and valid",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "boundary: page 0 is rejected or normalized",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "boundary: very large page is non-success or empty",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "invalid page parameter -1 is rejected or normalized @api",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "invalid page parameter abc is rejected or normalized @api",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "invalid page parameter 1.5 is rejected or normalized @api",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "negative: unknown endpoint returns a client or server error",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "invalid product id ' ' is not accepted @api",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "invalid product id 'not-a-real-id' is not accepted @api",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "generated draft: shop home loads",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "home accessibility scan @a11y",
+      "expectedStatus": "failed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "failed"
+      ]
+    },
+    {
+      "title": "search data-driven: pliers @smoke @regression",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "search data-driven: hammer @smoke @regression",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "search data-driven: saw @smoke @regression",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "search data-driven: drill @smoke @regression",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "search data-driven: sander @smoke @regression",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "category filter Pliers narrows the product set @regression",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "sort name ascending changes result order @regression",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "cart quantity edge: changing quantity to 3 @regression @quarantine",
+      "expectedStatus": "skipped",
+      "outcome": "skipped",
+      "attemptStatuses": [
+        "skipped"
+      ]
+    },
+    {
+      "title": "negative login rejects invalid credentials @regression",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "product detail exposes name, price and add control @smoke",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "eco-friendly filter must leave only eco-friendly products",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "name A-Z sort must order product names ascending",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "navigation and sort labels must use the correct text",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "Expand Testing identifies two broken images",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "Expand Testing reports the documented JavaScript error",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "Sauce Demo problem account shows different catalog images",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "Buggy Cars exposes the known broken Twitter link @regression",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "The Internet exposes the two known broken images @regression",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "The Internet exposes the known JavaScript error @regression @known-defect",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "The Internet detects the random typo when it appears @regression",
+      "expectedStatus": "skipped",
+      "outcome": "skipped",
+      "attemptStatuses": [
+        "skipped"
+      ]
+    },
+    {
+      "title": "opens the shop and searches for pliers",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "opens a product and reaches the add-to-cart control",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "can add the first product to cart",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    },
+    {
+      "title": "stable home heading visual snapshot @visual",
+      "expectedStatus": "passed",
+      "outcome": "expected",
+      "attemptStatuses": [
+        "passed"
+      ]
+    }
+  ]
+}

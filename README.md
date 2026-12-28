@@ -1,30 +1,181 @@
-# Portfolio
+# 👋 Daniel Wojciechowski – QA & Test Automation Specialist
 
-## About me
+**Software Tester | Test Automation Engineer | Quality Assurance Specialist**
 
-My name is Daniel Wojciechowski. I am a tester with over 1 year of commercial experience. My main goal is to gain experience and develop my techstack. On this page I will be sharing my knowlegde gained from personal studies and research
+> Passionate about ensuring software quality through comprehensive testing, test automation, and AI-assisted quality assurance. With 5+ years of commercial experience, I specialize in building robust automation frameworks, designing effective test strategies, and collaborating with cross-functional teams.
 
-## Tools 
+---
 
-* Jira
-* Azure
+## 🎯 About Me
 
-## Certificates
+I'm a Quality Assurance Specialist with extensive experience in manual and automated testing across web, mobile, desktop, and API domains. My focus is on delivering high-quality software through thorough testing, intelligent risk-based approaches, and leveraging cutting-edge tools including AI/LLM-assisted testing and test generation.
 
-* ISTQB Foundation Level
-* IT Technician degree
+---
 
-## Courses
+## 🛠️ Technical Skills
 
-* Coders Lab Manual Tester
+### **Programming & Scripting**
+- **JavaScript** – Test automation, API testing in code
+- **Java** - Test automation, API testing in code
+- **Python** – Test automation
 
-## My Test Documentation
+### **Test Automation & Testing Tools**
+| Category | Technologies |
+|----------|---------------|
+| **Web UI Automation** | Cypress, Playwright (JS), SeleniumJS, Selenium (Java) |
+| **Mobile Testing** | Appium, Maestro, Android Studio, Xcode, BrowserStack |
+| **API Testing** | Postman, SOAP UI, Rest Assured (Java), Swagger/OpenAPI, WireMock |
+| **Performance Testing** | JMeter |
+| **Test Management** | Jira Xray, Azure Test Plans, Zephyr |
+| **BDD & Test Frameworks** | Cucumber, Gherkin |
+| **Test Reporting & Analytics** | Allure Reports, SonarQube |
+| **CI/CD Integration** | GitLab CI, Bitbucket Pipelines, Azure DevOps |
+| **Version Control** | Git, GitLab, Bitbucket |
+| **Database & Data** | MongoDB, SQL, DBeaver |
 
-* Bug reports
-* Test cases
+### **Platforms & Operating Systems**
+- Windows, macOS, iOS, Android
 
-## My Test Case Examples
+### **QA Expertise**
+- **Testing Types:** Manual, Automated, Exploratory, Functional, E2E, Integration, Performance, Smoke, Regression, API Contract Testing, Accessibility (WCAG)
+- **Specializations:** 
+  - Test Automation & Maintenance
+  - API Testing (Postman & Code-based)
+  - Mobile Test Automation (Android/iOS)
+  - Binary Application Testing
+  - CI/CD Pipeline Integration
+  - Risk-Based Testing & Test Strategy
+  - Root Cause Analysis & Debugging Support
+- **AI/LLM Tools:** Test design acceleration, test case generation, documentation, test code development
 
-* [(ENG) Test cases for Rockmetalshop.pl](https://docs.google.com/spreadsheets/d/1vYufT6wvbZPd5n4V8VjCIn0dfrEDeoPuTmiFf0pA2bM/edit?usp=sharing)
-* [(PL) Test cases for Rockmetalshop.pl](https://docs.google.com/spreadsheets/d/16Wy5cFgZu1iFpcOqpk89DwHcyQE16vPTeE8WYrivS9Y/edit?usp=sharing)
+### **Other Tools & Skills**
+- Jira, Confluence, Zephyr
+- Design review tools: Figma, Miro
+- Graphic design: Adobe Photoshop, Adobe Illustrator
+- Database tools: DBeaver
+- DevTools, logging & log analysis
+- Kubernetes – test environment orchestration
+- Bash / Shell scripting – API testing
+- Requirements analysis, Product thinking, Bug reproduction
+- Cross-browser & cross-platform testing
+- Team communication & stakeholder management
 
+### **AI Assistant & LLM Tools**
+- **GitHub Copilot** – Code generation, test automation support, debugging
+- **Claude** – Test case design, documentation, test code generation, analysis
+- **ChatGPT / OpenAI** – Requirements analysis, test strategy, documentation
+- **Google Gemini** – Complex problem analysis, test scenario design
+- **Perplexity** – Research and information gathering for test scenarios
+
+---
+
+## 💼 Professional Experience
+
+### **Software Tester** | Euvic S.A. | Jan 2022 – Present
+*Testing web, desktop, and mobile applications for enterprise clients*
+
+**Key Responsibilities:**
+- Design and execution of test scenarios and test cases for web, desktop, and mobile applications
+- Development and maintenance of automated test scripts using **Cypress, Playwright, and Selenium** (JavaScript, Java)
+- **Mobile test automation** for Android/iOS using **Appium and Maestro**
+- **API testing** both via **Postman** and in code using **Rest Assured** (Java)
+- **Performance testing** and binary application testing
+- Accessibility testing (WCAG standards)
+- Smoke, regression, and integration testing
+- **CI/CD pipeline integration** (GitLab CI, Azure DevOps, Bitbucket Pipelines)
+- Defect management and documentation (Jira Xray, Azure DevOps, ClickUp, Confluence)
+- Root cause analysis, debugging support, and test result analysis
+- Visual consistency verification using Figma and design compliance audits
+- Backend data validation and API contract validation
+- **AI/LLM-assisted testing** for accelerated test design, analysis, and code development
+- Cross-browser and cross-platform testing
+- Multilingual communication with stakeholders (English B2+)
+
+### **Tester Team Support** | Onex Group | Jun 2021 – Dec 2021
+*Quality assurance for web and desktop applications*
+
+**Key Responsibilities:**
+- Testing web and desktop applications
+- Creating and maintaining test documentation
+- Smoke, regression, integration, and post-implementation testing
+- Defect reproduction and test scenario development
+
+---
+
+## 📊 Selected Projects
+
+### **Vehicle Health Monitoring Application** 🌟
+*Mobile app for automotive health monitoring and emergency assistance*
+- **API testing:** Postman & **Rest Assured (Java)**
+- Mobile testing (Android/iOS)
+- **LLM-assisted testing** for accelerated test design & code development
+- Internal documentation & maintenance
+- **Tech:** Postman, Rest Assured, Mobile testing, LLM tools
+
+### **Freight & Logistics Management Platform**
+*Personnel and freight offer management with AI bot integration*
+- Manual & API testing
+- Multi-system integration testing
+- **AI bot testing** using LLM tools and AI-assisted testing
+- **Tech:** Postman, Manual testing, AI testing
+
+### **Public Transport Application**
+*Employee task management system with modules for contacts, security, and routes*
+- Front-end automation: **Cypress (JavaScript)**
+- API testing: **Postman**
+- Manual testing & documentation
+- **Tech:** Cypress, Postman
+
+### **Online Store Promotion Manager**
+*Promotional campaign management application*
+- Comprehensive manual testing
+- **Tech:** Manual testing, Documentation
+
+### **Social & Youth Care Management System**
+*Coordination and management platform for social services*
+- Manual and API testing
+- Test scenario design
+- Internal documentation
+- **Tech:** Postman, Test scenarios
+
+### **Office Inventory Management System**
+*Enterprise inventory solution for company offices*
+- Automated front-end tests: **Cypress (JavaScript)**
+- Automated API tests: **Postman**
+- Manual testing & documentation maintenance
+- **Tech:** Cypress, Postman, JavaScript
+---
+
+## 🎓 Education & Certifications
+
+### **Certificates - Quality Assurance**
+- **ISTQB Foundation Level** (International Software Testing Qualifications Board)
+
+### **Certificates - Anthropic** 
+- **Claude 101** (Anthropic)
+- **Claude Platform 101** (Anthropic)
+- **Claude Code 101** (Anthropic)
+- **Building with the Claude API** (Anthropic)
+- **Claude Code in Action** (Anthropic)
+- **Introduction to Claude Cowork** (Anthropic)
+- **Introduction to agent skills** (Anthropic)
+- **Introduction to subagents** (Anthropic)
+- **Introduction to Model Context Protocol** (Anthropic)
+- **Model Context Protocol: Advanced Topics** (Anthropic)
+- **AI Fluency: Framework & Foundations** (Anthropic)
+- **AI Capabilities and Limitations** (Anthropic)
+
+### **Education**
+- **IT Technician Degree** (ZSPM Katowice, 2016-2020)
+
+### **Professional Training**
+- Coders Lab – Manual Tester Course
+
+---
+
+## 🌐 Languages
+
+| Language | Level | Framework |
+|----------|-------|-----------|
+| **English** | B2 (Independent User) | CEFR |
+| **Polish** | Native Speaker | — |

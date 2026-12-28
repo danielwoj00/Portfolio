@@ -1,0 +1,41 @@
+{
+  "name": "01-playwright-test-agents",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "test:api": "playwright test --grep @api",
+    "test:refined": "playwright test tests/refined",
+    "test:bugged": "playwright test tests/refined/known-bugs.spec.ts",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:regression": "playwright test --grep @regression",
+    "test:public-bugs": "playwright test tests/refined/public-bug-sites.spec.ts",
+    "test:demo-defects": "playwright test --grep @known-defect",
+    "test:show-defects": "playwright test --config playwright.defects.config.ts",
+    "test:showcase": "playwright test --config playwright.showcase.config.ts",
+    "report:showcase": "playwright show-report reports/latest",
+    "test:a11y": "playwright test --grep @a11y",
+    "test:visual": "playwright test --grep @visual",
+    "lint": "eslint .",
+    "format": "prettier --write ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
+    "prettier": "^3.10.3",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.77.0",
+    "zod": "^4.6.7"
+  }
+}
