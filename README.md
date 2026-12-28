@@ -102,49 +102,31 @@ Quality Assurance Engineer with 5+ years of experience in manual and automated t
 
 ---
 
-## Selected Projects
+## Selected Projects (Euvic S.A.)
 
-### **Vehicle Health Monitoring Application**
-*Mobile app for automotive health monitoring and emergency assistance*
-- **API testing:** Postman & **Rest Assured (Java)**
-- Mobile testing (Android/iOS)
-- **LLM-assisted testing** for accelerated test design & code development
-- Internal documentation & maintenance
-- **Tech:** Postman, Rest Assured, Mobile testing, LLM tools
+## Vehicle Health Monitoring Application | 12 months | QA Engineer (team of 3 QA)
+Mobile application for vehicle health monitoring and emergency assistance.
+- Tested both backend and mobile frontend, with primary responsibility for backend quality.
+- Built and maintained REST API tests in Rest Assured (Java) and a Postman collection.
+- Worked in Scrum sprints, verifying features within the sprint cycle.
+- Used LLM tools to support test design and test code development.
 
-### **Freight & Logistics Management Platform**
-*Personnel and freight offer management with AI bot integration*
-- Manual & API testing
-- Multi-system integration testing
-- **AI bot testing** using LLM tools and AI-assisted testing
-- **Tech:** Postman, Manual testing, AI testing
+## Freight and Logistics Management Platform | 6 months | Sole QA
+Platform for freight offer and personnel management with an AI chatbot that collects offer details by talking to users on freight exchange websites.
+- Responsible for the entire QA process as the only tester on the project.
+- Tested the AI chatbot's conversations: correctness of collected offer data, handling of unexpected and edge-case user inputs, and response quality.
+- Performed API and multi-system integration testing.
 
-### **Public Transport Application**
-*Employee task management system with modules for contacts, security, and routes*
-- Front-end automation: **Cypress (JavaScript)**
-- API testing: **Postman**
-- Manual testing & documentation
-- **Tech:** Cypress, Postman
+## Public Transport Application | 12 months | QA Engineer (2 QA)
+Employee task management system with contacts, security, equipment and route modules.
+- Performed manual functional and regression testing across all modules.
+- Developed Cypress automated tests and tested REST APIs with Postman.
 
-### **Online Store Promotion Manager**
-*Promotional campaign management application*
-- Comprehensive manual testing
-- **Tech:** Manual testing, Documentation
+## Online Store Promotion Manager | 12 months | Sole QA
+Application for planning and managing promotional campaigns in an online store.
+- Responsible for the entire QA process as the only tester: test planning, test case design, documentation and execution.
+- Developed Cypress automated tests and performed API and manual testing.
 
-### **Social & Youth Care Management System**
-*Coordination and management platform for social services*
-- Manual and API testing
-- Test scenario design
-- Internal documentation
-- **Tech:** Postman, Test scenarios
-
-### **Office Inventory Management System**
-*Enterprise inventory solution for company offices*
-- Automated front-end tests: **Cypress (JavaScript)**
-- Automated API tests: **Postman**
-- Manual testing & documentation maintenance
-- **Tech:** Cypress, Postman, JavaScript
----
 
 ## Education & Certifications
 
