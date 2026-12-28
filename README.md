@@ -1,6 +1,6 @@
 # Daniel Wojciechowski – QA & Test Automation Specialist
 
-**Software Tester | Test Automation Engineer | QA Engineert**
+**Software Tester | Test Automation Engineer | QA Engineer**
 
 > Passionate about ensuring software quality through comprehensive testing, test automation, and AI-assisted quality assurance. With 5+ years of commercial experience, I specialize in building robust automation frameworks, designing effective test strategies, and collaborating with cross-functional teams.
 
