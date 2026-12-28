@@ -8,7 +8,7 @@
 
 ## About Me
 
-I'm a Quality Assurance Specialist with extensive experience in manual and automated testing across web, mobile, desktop, and API domains. My focus is on delivering high-quality software through thorough testing, intelligent risk-based approaches, and leveraging cutting-edge tools including AI/LLM-assisted testing and test generation.
+Quality Assurance Engineer with 5+ years of experience in manual and automated testing across web, mobile, desktop and API domains. Focused on delivering high-quality software through thorough, risk-based testing and AI/LLM-assisted test design and test generation. Experienced with Cypress, Playwright, Appium, Rest Assured and CI/CD pipelines. ISTQB certified.
 
 ---
 
