@@ -81,36 +81,21 @@ Remove-Item Env:RUN_QUARANTINE
 
 ## Report access through CI and GitHub Pages
 
-The [workflow](../../.github/workflows/ci.yml) is configured at the enclosing
-repository root. Once pushed there, it runs the main Playwright
+The [workflow](../../.github/workflows/ci.yml) at the repository root runs the main Playwright
 suite with `npm test` on pushes, pull requests and manual dispatch, then uploads
 `playwright-main-report` as an Actions artifact when the report exists.
 Artifacts have limited retention and availability depends on repository access.
 The workflow does not run or publish the separate showcase configuration.
 
 The workflow also builds a site with [build-site.ps1](../build-site.ps1) and
-deploys it with the official Pages actions only from the `main` branch after
-the test steps have run. It copies the CI-generated main Playwright suite HTML
+deploys it with the official Pages actions only after successful tests on
+`main`. It copies the CI-generated main Playwright suite HTML
 report, not `reports/latest/`. The site's current UI label is
 **Toolshop suite**, although the suite also includes checks on other practice sites.
-The workflow can deploy after test failures and then fail the job, so check
-both the deployment and test results.
 
-No public Pages URL is established here. To publish one, the owner must:
-
-1. Review the intended report and attachments for sensitive data before
-   publishing; Pages may be publicly accessible.
-2. Push the enclosing repository, including `ai-qa-portfolio` and the
-   root-level workflow, to GitHub and ensure this workflow runs from `main`;
-   the configured deployment does not run from a branch named `master`.
-3. In repository **Settings → Pages**, set **Source** to **GitHub Actions**.
-4. Run or rerun **Portfolio QA CI** from `main` after enabling Pages. Once
-   the workflow and deployment succeed, open the URL shown in Pages settings
-   and select **Toolshop suite**. Alternatively, download the
-   `playwright-main-report` artifact from the Actions run and open it with
-   `npx playwright show-report path\to\playwright-main-report.zip`.
-
-The push, workflow execution and Pages setup have not been verified here.
+[Open the live report](https://danielwoj00.github.io/Portfolio/reports/playwright-main/),
+or download the `playwright-main-report` artifact from the Actions run. Pages
+is public, so review reports and attachments for sensitive data before publishing.
 Pages shows the report from a deployed run, not a permanent archive of every
 run. For local site preview, run `..\build-site.ps1` from this directory
 after generating the main report; a missing report is displayed as missing.

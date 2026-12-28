@@ -1,5 +1,9 @@
 # AI-assisted QA portfolio
 
+[![Portfolio QA CI](https://github.com/danielwoj00/Portfolio/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/danielwoj00/Portfolio/actions/workflows/ci.yml?query=branch%3Amain)
+
+[Live test report](https://danielwoj00.github.io/Portfolio/reports/playwright-main/)
+
 This portfolio demonstrates UI, API, accessibility and visual testing with
 Playwright, alongside exploratory testing of public practice applications.
 It combines test code, reports and examples of AI-assisted test development.
@@ -77,6 +81,5 @@ report that also includes intentionally failing defect demonstrations, see the
 ## CI and publication
 
 The [GitHub Actions workflow](../.github/workflows/ci.yml) is configured to run
-the main suite and deploy its report to GitHub Pages from `main`. Deployment
-has not been verified, and no public report URL is claimed. See
+the main suite and deploy its report to GitHub Pages from `main`. See
 [report access and setup](01-playwright-test-agents/README.md#report-access-through-ci-and-github-pages).
