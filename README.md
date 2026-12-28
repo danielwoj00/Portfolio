@@ -1,4 +1,4 @@
-# 👋 Daniel Wojciechowski – QA & Test Automation Specialist
+# Daniel Wojciechowski – QA & Test Automation Specialist
 
 **Software Tester | Test Automation Engineer | Quality Assurance Specialist**
 
@@ -6,13 +6,13 @@
 
 ---
 
-## 🎯 About Me
+## About Me
 
 I'm a Quality Assurance Specialist with extensive experience in manual and automated testing across web, mobile, desktop, and API domains. My focus is on delivering high-quality software through thorough testing, intelligent risk-based approaches, and leveraging cutting-edge tools including AI/LLM-assisted testing and test generation.
 
 ---
 
-## 🛠️ Technical Skills
+## Technical Skills
 
 ### **Programming & Scripting**
 - **JavaScript** – Test automation, API testing in code
@@ -69,7 +69,7 @@ I'm a Quality Assurance Specialist with extensive experience in manual and autom
 
 ---
 
-## 💼 Professional Experience
+## Professional Experience
 
 ### **Software Tester** | Euvic S.A. | Jan 2022 – Present
 *Testing web, desktop, and mobile applications for enterprise clients*
@@ -102,9 +102,9 @@ I'm a Quality Assurance Specialist with extensive experience in manual and autom
 
 ---
 
-## 📊 Selected Projects
+## Selected Projects
 
-### **Vehicle Health Monitoring Application** 🌟
+### **Vehicle Health Monitoring Application**
 *Mobile app for automotive health monitoring and emergency assistance*
 - **API testing:** Postman & **Rest Assured (Java)**
 - Mobile testing (Android/iOS)
@@ -146,7 +146,7 @@ I'm a Quality Assurance Specialist with extensive experience in manual and autom
 - **Tech:** Cypress, Postman, JavaScript
 ---
 
-## 🎓 Education & Certifications
+## Education & Certifications
 
 ### **Certificates - Quality Assurance**
 - **ISTQB Foundation Level** (International Software Testing Qualifications Board)
@@ -173,7 +173,7 @@ I'm a Quality Assurance Specialist with extensive experience in manual and autom
 
 ---
 
-## 🌐 Languages
+## Languages
 
 | Language | Level | Framework |
 |----------|-------|-----------|
